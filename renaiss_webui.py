@@ -139,6 +139,16 @@ LINK_ONLY_SITES = {
         "url": lambda q: f"https://magi.camp/search/{urllib.parse.quote(q)}",
         "note": "Magi 為 JS 渲染",
     },
+    "gemrate": {
+        "name": "GemRate",
+        "url": lambda q: f"https://www.gemrate.com/search?q={urllib.parse.quote(q)}",
+        "note": "PSA/BGS/CGC 鑑定卡評級趨勢與價格追蹤",
+    },
+    "snkrdunk": {
+        "name": "SNKRDUNK",
+        "url": lambda q: f"https://snkrdunk.com/products?keyword={urllib.parse.quote(q)}",
+        "note": "日本潮流/卡片交易平台",
+    },
     "psacert": {
         "name": "PSA Cert 查詢",
         "url": lambda q: f"https://www.psacard.com/cert/{urllib.parse.quote(q)}",
@@ -369,6 +379,8 @@ HTML = r"""
         <label><input type="checkbox" name="site" value="ruten" {% if 'ruten' in form.sites %}checked{% endif %}> 露天</label>
         <label><input type="checkbox" name="site" value="surugaya" {% if 'surugaya' in form.sites %}checked{% endif %}> 駿河屋</label>
         <label><input type="checkbox" name="site" value="magi" {% if 'magi' in form.sites %}checked{% endif %}> Magi</label>
+        <label><input type="checkbox" name="site" value="gemrate" {% if 'gemrate' in form.sites %}checked{% endif %}> GemRate</label>
+        <label><input type="checkbox" name="site" value="snkrdunk" {% if 'snkrdunk' in form.sites %}checked{% endif %}> SNKRDUNK</label>
         <label><input type="checkbox" name="site" value="psacert" {% if 'psacert' in form.sites %}checked{% endif %}> PSA Cert</label>
         <label><input type="checkbox" name="site" value="yahootw" {% if 'yahootw' in form.sites %}checked{% endif %}> Yahoo TW</label>
         <label><input type="checkbox" name="site" value="ptt" {% if 'ptt' in form.sites %}checked{% endif %}> PTT</label>
